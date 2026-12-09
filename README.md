@@ -11,7 +11,7 @@ CrackNJ156 is a manually annotated high-resolution pavement crack segmentation d
 - Classes: 1 (crack)
 - Annotation format: paired PNG masks
 
-The dataset covers road pavements with asphalt, concrete, stone, and terrazzo materials captured between 2020 and 2021 under natural daylight and street lamplight. In the source release (`10.5281/zenodo.6526409`), image files and mask files correspond 1-to-1 in sorted filename order (155 images contain crack masks and 1 image, `014.png`, has an empty background mask).
+The dataset covers road pavements with asphalt, concrete, stone, and terrazzo materials captured between 2020 and 2021 under natural daylight and street lamplight. In the source release (`10.5281/zenodo.6526409`), 155 images contain crack masks and 1 has an empty background mask.
 
 
 ## Source Dataset

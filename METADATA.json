@@ -165,7 +165,7 @@
     "temporal_scope": "Images collected in 2020 and 2021; published in 2022"
   },
   "quality_assurance": {
-    "annotation_quality": "Manually annotated pixel-level crack masks released in the Zenodo source deposit (155 images with crack masks and 1 image, 014.png, with an empty background mask; near-zero antialiased background intensities 0-9 are excluded as background while foreground intensities 246-255 represent crack pixels).",
+    "annotation_quality": "Manually annotated pixel-level crack masks released in the Zenodo source deposit (155 images with crack masks and 1 with an empty background mask).",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published dataset and journal article"
   },
